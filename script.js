@@ -50,14 +50,6 @@ button.forEach((btn) => {
             btn.textContent !== 'C') return;
 
         adjustFontSize(input.textContent, input)
-        // if (input.textContent.length > 8) input.style.fontSize = "2.5rem";
-        // if (input.textContent.length > 12) input.style.fontSize = "1.7rem";
-        // if (
-        //     input.textContent.length >= 18 &&
-        //     !this.classList.contains("equal") &&
-        //     !this.classList.contains("backspace") &&
-        //     this.textContent !== "C"
-        // ) return;
 
         const value = btn.textContent.trim();
 
@@ -120,6 +112,7 @@ button.forEach((btn) => {
 
         // EQUAL
         if (btn.classList.contains("equal")) {
+            if (firstNum === "" || operator === "" || secondNum === "") return;
 
             let a = Number(firstNum);
             let b = Number(secondNum);
